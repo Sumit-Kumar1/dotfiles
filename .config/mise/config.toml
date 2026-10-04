@@ -55,7 +55,6 @@ zoxide = "latest"
 [dotfiles]
 "~/.bashrc" = {}
 "~/.zshrc" = {}
-"~/.gitconfig" = {}
 "~/.config/kitty" = {}
 "~/.config/mise" = {}
 "~/.config/nix-env" = {}
