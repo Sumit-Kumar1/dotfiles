@@ -8,6 +8,7 @@ return {
   },
   {
     "rusagaib/oas-preview.nvim",
+    cmd = { "OASPreview", "OASPreviewStop", "OASPreviewCheck", "OASPreviewConf" },
     config = function()
       require("oas-preview").setup({
         port = "1111", -- up-to-you

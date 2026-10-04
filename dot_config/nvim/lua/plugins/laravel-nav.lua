@@ -1,10 +1,23 @@
 return {
   {
     "ricardoramirezr/blade-nav.nvim",
-    dependencies = { "hrsh7th/nvim-cmp" }, -- Or blink.cmp if using LazyVim's newer variants
     ft = { "blade", "php" },
     opts = {
-      close_keymaps = true, -- Inherits your global keymaps naturally
+      close_keymaps = true,
+    },
+  },
+  {
+    "saghen/blink.cmp",
+    opts = {
+      sources = {
+        per_filetype = {
+          blade = { inherit_defaults = true, "blade-nav" },
+          php = { inherit_defaults = true, "blade-nav" },
+        },
+        providers = {
+          ["blade-nav"] = { name = "blade-nav", module = "blade-nav.integrations.blink" },
+        },
+      },
     },
   },
 }

@@ -2,21 +2,9 @@ return {
   {
     "mfussenegger/nvim-lint",
     opts = {
+      -- nvim-lint's built-in golangci-lint args auto-detect v1/v2
       linters_by_ft = {
-        go = { "golangci-lint" },
-      },
-      linters = {
-        ["golangci-lint"] = {
-          args = {
-            "run",
-            "--out-format",
-            "json",
-            "--show-stats=false",
-            "--print-issued-lines=false",
-            "--print-linter-name=false",
-            "--fast", -- Recommended for editor integration
-          },
-        },
+        go = { "golangcilint" },
       },
     },
   },

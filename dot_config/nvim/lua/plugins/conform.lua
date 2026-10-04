@@ -2,13 +2,9 @@ return {
   "stevearc/conform.nvim",
   opts = {
     formatters_by_ft = {
-      -- use goimports / gofumpt for formatting
-      go = { "goimports", "golangci-lint", "gofmt" },
-      php = { "pint" }, -- Prioritizes Pint for formatting .php files
-    },
-    format_on_save = {
-      -- never fallback to LSP formatting if conform is configured
-      lsp_format = "never",
+      -- goimports already runs gofmt; gopls has gofumpt off, so match that
+      go = { "goimports" },
+      php = { "pint" },
     },
   },
 }
