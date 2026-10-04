@@ -8,7 +8,8 @@
 atuin = "latest"
 bat = "latest"
 bottom = "latest"
-coreutils = "latest"
+# uutils: relink applets (ls, cp, ...) into ~/.local/uutils/bin on each install/upgrade
+coreutils = { version = "latest", postinstall = 'd=~/.local/uutils/bin; mkdir -p $d; b=$(echo $MISE_TOOL_INSTALL_PATH/*/coreutils); for a in $($b --list); do ln -sf $b $d/$a; done' }
 delta = "latest"
 dust = "latest"
 eza = "latest"
@@ -62,6 +63,9 @@ zoxide = "latest"
 
 # update with `mise bootstrap repos update`
 [bootstrap.repos]
+"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh" }
+"~/.oh-my-zsh/custom/plugins/autoupdate" = { url = "https://github.com/TamCore/autoupdate-oh-my-zsh-plugins" }
+"~/.oh-my-zsh/custom/plugins/zsh-completions" = { url = "https://github.com/zsh-users/zsh-completions" }
 "~/.oh-my-zsh/custom/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions" }
 "~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting" }
 "~/.oh-my-zsh/custom/plugins/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab" }

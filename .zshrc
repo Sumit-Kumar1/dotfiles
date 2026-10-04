@@ -15,7 +15,7 @@ export ZSH="$HOME/.oh-my-zsh"
 # load a random theme each time Oh My Zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
-ZSH_THEME="robbyrussell"
+ZSH_THEME="" # starship draws the prompt
 
 # Set list of themes to pick from when loading at random
 # Setting this variable when ZSH_THEME=random will cause zsh to load
@@ -124,7 +124,7 @@ source $ZSH/oh-my-zsh.sh
 
 # ---- Dev environment (user-local, no sudo) ----
 export PATH="$HOME/.local/uutils/bin:$PATH"
-export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$HOME/go/bin:$HOME/.pixi/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/go/bin:$HOME/.pixi/bin:$PATH"
 export LD_LIBRARY_PATH="$HOME/.local/lib:$LD_LIBRARY_PATH"
 export PKG_CONFIG_PATH="$HOME/.pixi/envs/cgo/lib/pkgconfig:$HOME/.local/lib/pkgconfig:$PKG_CONFIG_PATH"
 
