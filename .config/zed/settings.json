@@ -1,0 +1,161 @@
+// Zed settings — styled to match the LazyVim setup (gruvbox soft, vim, space leader).
+// Previous version: settings.json.bak-2026-12-04
+{
+  // ── Look: gruvbox soft like nvim ───────────────────────────────
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Light Soft",
+    "dark": "Gruvbox Dark Soft"
+  },
+  // light transparency; GNOME has no blur, so "blurred" would look the same
+  "theme_overrides": {
+    "Gruvbox Dark Soft": {
+      "background.appearance": "transparent",
+      "background": "#32302fe6",
+      "editor.background": "#00000000",
+      "editor.gutter.background": "#00000000",
+      "panel.background": "#00000000",
+      "tab_bar.background": "#00000000",
+      "tab.active_background": "#3c383680",
+      "tab.inactive_background": "#00000000",
+      "toolbar.background": "#00000000",
+      "title_bar.background": "#32302fe6",
+      "status_bar.background": "#32302fe6",
+      "terminal.background": "#00000000"
+    }
+  },
+  "icon_theme": {
+    "mode": "system",
+    "light": "Colored Zed Icons Theme Dark",
+    "dark": "Colored Zed Icons Theme Dark"
+  },
+  "ui_font_family": "CaskaydiaCove Nerd Font Propo",
+  "buffer_font_family": "JetBrainsMonoNL Nerd Font Propo",
+  "ui_font_size": 18.0,
+  "buffer_font_size": 18.0,
+  "buffer_line_height": "comfortable",
+
+  // ── Editor: nvim-like chrome ───────────────────────────────────
+  "relative_line_numbers": "enabled",
+  "cursor_blink": false,
+  "current_line_highlight": "all",
+  "vertical_scroll_margin": 4, // LazyVim scrolloff
+  "scrollbar": { "show": "never" },
+  "minimap": { "show": "never" },
+  "sticky_scroll": { "enabled": true }, // like treesitter-context
+  "colorize_brackets": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_background": false
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+    "quick_actions": false,
+    "selections_menu": false
+  },
+  "tab_bar": {
+    "show": true,
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+    "show_diagnostics": "errors",
+    "show_close_button": "hidden"
+  },
+  "active_pane_modifiers": {
+    "inactive_opacity": 0.85
+  },
+  "centered_layout": {
+    "left_padding": 0.15,
+    "right_padding": 0.15
+  },
+  "title_bar": {
+    "show_branch_status_icon": true,
+    "show_onboarding_banner": false,
+    "show_user_picture": false
+  },
+  "status_bar": {
+    "cursor_position_button": true,
+    "active_language_button": true
+  },
+
+  // ── Vim ────────────────────────────────────────────────────────
+  "vim_mode": true,
+  "which_key": { "enabled": true, "delay_ms": 400 },
+  "vim": {
+    "use_smartcase_find": true,
+    "use_system_clipboard": "always",
+    "toggle_relative_line_numbers": true,
+    "highlight_on_yank_duration": 200
+  },
+
+  // ── Panels ─────────────────────────────────────────────────────
+  "project_panel": {
+    "git_status_indicator": true,
+    "diagnostic_badges": true,
+    "bold_folder_labels": true,
+    "dock": "right"
+  },
+  "terminal": {
+    "copy_on_select": true,
+    "shell": "system",
+    "font_family": "JetBrainsMonoNL Nerd Font Propo"
+  },
+
+  // ── Git ────────────────────────────────────────────────────────
+  "git": {
+    "commit_view": {
+      "expand_description": false
+    },
+    "inline_blame": {
+      "location": "status_bar"
+    },
+    "gutter_debounce": 300,
+    "auto_fetch": {
+      "enabled": true
+    },
+    "date_format": "locale"
+  },
+
+  // ── Misc (unchanged) ───────────────────────────────────────────
+  "cli_default_open_behavior": "new_window",
+  "instrumentation": {
+    "performance_profiler": {
+      "enabled": false
+    }
+  },
+  "proxy": "",
+  "calls": {
+    "mute_on_join": true
+  },
+  "redact_private_values": true,
+  "agent": {
+    "threads_sidebar": {
+      "position": "left"
+    },
+    "play_sound_when_agent_done": "when_hidden",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "fast": false,
+        "mode": "auto",
+        "model": "opus"
+      },
+      "type": "registry"
+    }
+  }
+}

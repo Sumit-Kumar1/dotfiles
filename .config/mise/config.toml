@@ -21,7 +21,7 @@ gh = "latest"
 "github:tummychow/git-absorb" = "latest"
 gitleaks = "latest"
 glow = "latest"
-go = "latest"
+go = "1.27.4"
 golangci-lint = "latest"
 hyperfine = "latest"
 java = "latest"
@@ -35,7 +35,7 @@ neovim = "latest"
 node = "lts"
 oha = "latest"
 "pipx:visidata" = "latest"
-python = "3.14"
+python = "3.15"
 ripgrep = "latest"
 ruff = "latest"
 sd = "latest"
@@ -49,17 +49,21 @@ watchexec = "latest"
 xh = "latest"
 yazi = "latest"
 zellij = "latest"
-zig = "0.16.0"
-zls = "0.16.0"
+zig = "0.17.1"
+zls = "0.17.0"
 zoxide = "latest"
 
 [dotfiles]
 "~/.bashrc" = {}
-"~/.zshrc" = {}
+"~/.cargo/.install_config.toml" = {}
 "~/.config/kitty" = {}
 "~/.config/mise" = {}
-"~/.config/nix-env" = {}
 "~/.config/nvim" = {}
+"~/.config/zed" = {}
+"~/.config/lazygit" = {}
+"~/.config/topgrade.toml" = {}
+"~/.pixi/config.toml" = {}
+"~/.zshrc" = {}
 
 # update with `mise bootstrap repos update`
 [bootstrap.repos]
@@ -69,3 +73,9 @@ zoxide = "latest"
 "~/.oh-my-zsh/custom/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions" }
 "~/.oh-my-zsh/custom/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting" }
 "~/.oh-my-zsh/custom/plugins/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab" }
+
+[settings]
+color = true
+
+[settings.self_update]
+auto = true

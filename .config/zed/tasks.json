@@ -1,0 +1,23 @@
+// Global tasks: full-screen TUIs opened in the center pane.
+[
+  {
+    "label": "lazygit",
+    "command": "lazygit",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal_target": "center",
+    "hide": "always",
+    "shell": "system"
+  },
+  {
+    "label": "lazydocker",
+    "command": "lazydocker",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false,
+    "reveal_target": "center",
+    "hide": "always",
+    "shell": "system"
+  }
+]

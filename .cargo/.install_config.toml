@@ -1,0 +1,3 @@
+[cargo-update]
+default_features = true
+features = ["vendored-openssl"]
